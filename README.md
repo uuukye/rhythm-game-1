@@ -1,9 +1,10 @@
 # rhythm-game-1
-a rhythm game with just three levels (and level 2 doesn't even have a song)
-It consists of three lanes, with hit and hold notes
+
+Demo link: https://uuukye.github.io/rhythm-game-1
 
 (The first song was from a copyright free site, and the second song (level 3) was made by my friend)
 
+This is a small rhythm game project created by me, it has three l
 Arrow keys to move!
 
 Left arrow key for left lane
