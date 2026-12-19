@@ -1,18 +1,47 @@
-# rhythm-game-1
+# rhythm game 1 (ninew rhythm game!)
 
-Demo link: https://uuukye.github.io/rhythm-game-1
+A small rhythm game project where you hit notes in time with the music using the arrow keys. The game features **three levels**.
 
-(The first song was from a copyright free site, and the second song (level 3) was made by my friend)
+## Demo
 
-This is a small rhythm game project created by me, it has three l
-Arrow keys to move!
+[**Play Rhythm Game**](https://uuukye.github.io/rhythm-game-1)
 
-Left arrow key for left lane
-Down arrow key for center lane
-Up arrow key for right lane
+## How to Play
 
-the hold notes were really hard to code, because you had to code the hit, the hold, and the release. The release was the hardest, the release did not register for some reason, but I managed to fix it. I also made the hold function more forgiving, if you accidentally release for a bit during the hold, it would still count as a hold.
+Use the arrow keys to hit the notes in the matching lanes:
 
-Also, I was really tired of updating the rectangle's and the other shape's position with windowWidth and windowHeight whenever the canvas would get resized. So I set a 800 by 500 canvas, and centered it so it looks way better.
+| Key | Lane |
+|---|---|
+| Left Arrow (←) | Left lane |
+| Down Arrow (↓) | Center lane |
+| Up Arrow (↑) | Right lane |
 
-<img width="865" height="533" alt="Screenshot 2026-10-29 at 3 25 19 PM" src="https://github.com/user-attachments/assets/8d0a80a5-9cc5-48ce-b1c6-7e3f417dec81" />
+Press the corresponding arrow key at the right time the note goes to the bottom (the gray rectangle)!
+
+## Development Challenges
+
+One of the most challenging parts of this project was coding **hold notes**.
+
+Unlike regular notes, hold notes require three separate actions to work:
+
+1. **Hit:** Detect when the player first presses the correct key.
+2. **Hold:** Track whether the key is being held for the required duration.
+3. **Release:** Detect when the player lets go of the key at the correct time.
+
+The release detection was especially difficult to get working. At first, releasing the key wasn't registering properly, but I eventually managed to fix it.
+
+I also made the hold mechanic more forgiving! :D If the player accidentally releases the key for a very short moment during a hold note, it can still count as a successful hold.
+
+
+## Music Credits
+
+- **First song:** Sourced from a copyright-free music website.
+- **Level 3 song:** Created by a friend.
+
+## Screenshot
+
+![Rhythm Game Screenshot](https://github.com/user-attachments/assets/8d0a80a5-9cc5-48ce-b1c6-7e3f417dec81)
+
+---
+
+Thanks for checking out my project!
